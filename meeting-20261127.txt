@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=5, user-scalable=yes">
+
+  <title>집현전21 제3차 정기회의 개최(2026.11.27) | 집현전21</title>
+  <meta name="description" content="2026년 11월 27일 집현전21 제3차 정기회의에서 임원진 확정 및 홈페이지 업데이트, 2027년 학술포럼 개최 및 발표자 선정, 회원 회비제도를 의결하였습니다.">
+  <meta name="keywords" content="집현전21, 제3차 정기회의, 2026년 11월 27일, 학술포럼, 임원진, 회원 회비제도">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0b1736">
+  <link rel="canonical" href="https://jhj21.kr/meeting-20261127.html">
+
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="집현전21">
+  <meta property="og:title" content="집현전21 제3차 정기회의 개최(2026.11.27)">
+  <meta property="og:description" content="2026년 11월 27일 집현전21 제3차 정기회의에서 임원진 확정 및 홈페이지 업데이트, 2027년 학술포럼 개최 및 발표자 선정, 회원 회비제도를 의결하였습니다.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://jhj21.kr/meeting-20261127.html">
+  <meta property="og:image" content="https://jhj21.kr/assets/meeting-20261127-01.jpg">
+
+  <link rel="stylesheet" href="./assets/style.css?v=20260321-1" />
+  <script src="./script.js?v=20260321-1" defer></script>
+
+  <style>
+    .meeting-hero{
+      padding:56px 0 24px;
+    }
+    .meeting-hero__title{
+      margin:0 0 14px;
+      font-size:44px;
+      line-height:1.2;
+      font-weight:800;
+      letter-spacing:-0.02em;
+      color:var(--navy);
+    }
+    .meeting-hero__meta{
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px;
+      margin-bottom:18px;
+    }
+    .meeting-pill{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      min-height:38px;
+      padding:0 14px;
+      border-radius:999px;
+      background:#f7f2e8;
+      border:1px solid #e5d7b7;
+      color:var(--navy);
+      font-size:14px;
+      font-weight:700;
+    }
+    .meeting-hero__desc{
+      margin:0;
+      font-size:18px;
+      line-height:1.9;
+      color:var(--muted);
+      max-width:980px;
+    }
+
+    .meeting-section{
+      padding:28px 0 72px;
+    }
+    .meeting-wrap{
+      max-width:980px;
+      margin:0 auto;
+    }
+    .meeting-cover{
+      margin:28px 0 34px;
+      border-radius:28px;
+      overflow:hidden;
+      border:1px solid var(--line);
+      box-shadow:var(--shadow);
+      background:#fff;
+    }
+    .meeting-cover img{
+      display:block;
+      width:100%;
+      height:auto;
+      object-fit:cover;
+    }
+    .meeting-caption{
+      margin:10px 4px 0;
+      font-size:14px;
+      line-height:1.6;
+      color:var(--muted);
+      text-align:center;
+    }
+
+    .meeting-card{
+      background:#fff;
+      border:1px solid var(--line);
+      border-radius:28px;
+      padding:34px 30px;
+      box-shadow:var(--shadow);
+    }
+
+    .meeting-block{
+      margin-bottom:34px;
+    }
+    .meeting-block:last-child{
+      margin-bottom:0;
+    }
+
+    .meeting-heading{
+      margin:0 0 16px;
+      font-size:30px;
+      line-height:1.3;
+      font-weight:800;
+      letter-spacing:-0.02em;
+      color:var(--navy);
+    }
+    .meeting-subheading{
+      margin:24px 0 10px;
+      font-size:22px;
+      line-height:1.4;
+      font-weight:800;
+      color:var(--navy);
+    }
+
+    .meeting-info{
+      display:grid;
+      grid-template-columns:140px 1fr;
+      gap:10px 18px;
+      margin:0;
+    }
+    .meeting-info dt{
+      font-weight:800;
+      color:var(--navy);
+    }
+    .meeting-info dd{
+      margin:0;
+      color:var(--text);
+      line-height:1.9;
+    }
+
+    .meeting-text{
+      margin:0;
+      font-size:18px;
+      line-height:1.95;
+      color:var(--text);
+    }
+
+    .meeting-list{
+      margin:0;
+      padding-left:22px;
+      font-size:18px;
+      line-height:1.95;
+      color:var(--text);
+    }
+    .meeting-list li{
+      margin-bottom:10px;
+    }
+    .meeting-list li:last-child{
+      margin-bottom:0;
+    }
+
+    .meeting-photo-grid{
+      display:grid;
+      grid-template-columns:repeat(2, 1fr);
+      gap:18px;
+      margin:28px 0 34px;
+    }
+    .meeting-photo{
+      background:#fff;
+      border:1px solid var(--line);
+      border-radius:22px;
+      overflow:hidden;
+      box-shadow:var(--shadow);
+    }
+    .meeting-photo img{
+      display:block;
+      width:100%;
+      height:280px;
+      object-fit:cover;
+    }
+    .meeting-photo__caption{
+      padding:12px 14px;
+      font-size:14px;
+      line-height:1.6;
+      color:var(--muted);
+      text-align:center;
+      background:#fff;
+    }
+
+    .meeting-highlight{
+      margin:24px 0 0;
+      padding:22px 24px;
+      border-radius:24px;
+      background:#f8fafc;
+      border:1px solid var(--line);
+    }
+    .meeting-highlight__title{
+      margin:0 0 10px;
+      font-size:20px;
+      font-weight:800;
+      color:var(--navy);
+    }
+    .meeting-highlight__text{
+      margin:0;
+      font-size:17px;
+      line-height:1.9;
+      color:var(--muted);
+    }
+
+    @media (max-width: 768px){
+      .meeting-hero__title{
+        font-size:34px;
+      }
+      .meeting-hero__desc,
+      .meeting-text,
+      .meeting-list{
+        font-size:16px;
+      }
+      .meeting-card{
+        padding:24px 18px;
+      }
+      .meeting-heading{
+        font-size:26px;
+      }
+      .meeting-subheading{
+        font-size:20px;
+      }
+      .meeting-info{
+        grid-template-columns:1fr;
+        gap:4px;
+      }
+      .meeting-photo-grid{
+        grid-template-columns:1fr;
+      }
+      .meeting-photo img{
+        height:auto;
+      }
+    }
+    .meeting-photo{margin:20px 0 24px;}
+    .meeting-photo img{height:auto;object-fit:contain;}
+    .meeting-cover{margin-bottom:10px;}
+    .meeting-block .meeting-text + .meeting-text{margin-top:12px;}
+    .meeting-signature{margin-top:32px;padding:24px;background:#0b1736;color:#fff;text-align:center;border-radius:18px;line-height:1.8;}
+    .meeting-signature strong{color:#e5d7b7;font-size:22px;}
+  </style>
+</head>
+<body>
+  <div id="siteHeader"></div>
+
+  <main>
+    <section class="meeting-hero"><div class="container"><div class="meeting-wrap">
+      <h1 class="meeting-hero__title">집현전21 제3차 정기회의 개최(2026.11.27)</h1>
+      <div class="meeting-hero__meta"><span class="meeting-pill">활동소식</span><span class="meeting-pill">제3차 정기회의</span><span class="meeting-pill">2026.11.27</span><span class="meeting-pill">동훈타워 20층</span></div>
+      <p class="meeting-hero__desc">임원진 확정 및 홈페이지 업데이트 · 2027년 학술포럼 개최 · 회원 회비제도 확정</p>
+      <div class="meeting-cover"><img src="./assets/meeting-20261127-01.jpg" alt="집현전21 제3차 정기회의 참석 임원 기념촬영"></div>
+      <p class="meeting-caption">집현전21 제3차 정기회의 참석 임원 기념촬영</p>
+    </div></div></section>
+    <section class="meeting-section"><div class="container"><div class="meeting-wrap"><article class="meeting-card">
+      <section class="meeting-block">
+        <h2 class="meeting-heading">1. 회의 개요</h2>
+        <p class="meeting-text">집현전21은 2026년 11월 27일 서울 강남구 동훈타워에서 제3차 정기회의를 개최하였다. 이날 회의에서는 조직 운영의 내실을 강화하고 학술활동을 활성화하기 위한 세 가지 주요 안건을 논의하고 의결하였다.</p>
+        <dl class="meeting-info" style="margin-top:20px">
+          <dt>회의명</dt><dd>집현전21 제3차 정기회의</dd>
+          <dt>일시</dt><dd>2026년 11월 27일(금) 18:00(식사)~20:50</dd>
+          <dt>장소</dt><dd>법무법인 대륙아주 회의실(동훈타워 20층)</dd>
+          <dt>주관</dt><dd>집현전21 사무국</dd>
+        </dl>
+      </section>
+      <section class="meeting-block">
+        <h2 class="meeting-heading">2. 이사장 및 회장 인사말</h2>
+        <p class="meeting-text">임기환 이사장은 집현전21의 발전을 위해 임원진의 적극적인 참여와 실천이 중요함을 강조하고, 각 분야 전문가들의 역량을 결집하여 세계적인 지식공동체로 발전해 나갈 것을 당부하였다.</p>
+        <figure class="meeting-photo"><img src="./assets/meeting-20261127-02.jpg" alt="인사말을 전하는 임기환 이사장" loading="lazy"><figcaption class="meeting-photo__caption">인사말을 전하는 임기환 이사장</figcaption></figure>
+        <p class="meeting-text">이승언 회장은 참석 임원들에게 감사의 뜻을 전하고, 집현전21의 발전을 위한 적극적인 협력과 소통을 강조하며 주요 안건에 대한 논의를 진행하였다.</p>
+        <figure class="meeting-photo"><img src="./assets/meeting-20261127-03.jpg" alt="정기회의 주요 안건을 논의하는 이승언 회장과 임원진" loading="lazy"><figcaption class="meeting-photo__caption">정기회의 주요 안건을 논의하는 이승언 회장과 임원진</figcaption></figure>
+      </section>
+      <section class="meeting-block">
+        <h2 class="meeting-heading">3. 주요 안건 및 의결사항</h2>
+        <h3 class="meeting-subheading">제1호 안건. 임원진 확정 및 홈페이지 업데이트</h3>
+        <p class="meeting-text">집현전21의 체계적인 조직 운영과 전문위원회 활성화를 위한 임원진 구성을 확정하였다.</p>
+        <p class="meeting-text">박상문 박사를 고문으로 추가 추대하고, 김유명 대표를 자문위원장으로 위촉하였으며, 송정임 교수의 문화예술 분야 합류를 확정하였다.</p>
+        <p class="meeting-text">아울러 변경된 조직도와 임원진의 사진 및 상세 프로필을 공식 홈페이지에 순차적으로 업데이트하기로 하였다.</p>
+        <div class="meeting-highlight"><h4 class="meeting-highlight__title">의결 결과</h4><p class="meeting-highlight__text">만장일치 가결</p></div>
+        <h3 class="meeting-subheading">제2호 안건. 2027년 학술포럼 개최 및 발표자 선정</h3>
+        <p class="meeting-text">학술연구 및 전문가 간 지식교류 활성화를 위하여 상·하반기 연 2회 정기 학술포럼을 추진하기로 하였으며, 2027년 상반기 학술포럼 발표자 3인을 확정하였다.</p>
+        <h4 class="meeting-subheading">상반기 학술포럼 발표자 및 발표 분야</h4>
+        <ul class="meeting-list">
+          <li><strong>임광선 박사(수석부회장)</strong><br>물리적 AI(Physical AI)를 활용한 노인 케어·복지 전략</li>
+          <li><strong>김진권 박사(대외협력위원장)</strong><br>K-컬처를 활용한 지역 브랜드 가치 향상</li>
+          <li><strong>김정옥 박사(사회복지위원장)</strong><br>초고령사회 마을 거점 지역 통합 돌봄 및 세대 통합</li>
+        </ul>
+        <p class="meeting-caption">※ 세부 발표 제목 및 개최 일정은 추후 확정하여 안내할 예정이다.</p>
+        <div class="meeting-highlight"><h4 class="meeting-highlight__title">의결 결과</h4><p class="meeting-highlight__text">발표자 3인 확정</p></div>
+        <h3 class="meeting-subheading">제3호 안건. 회원 회비제도 확정</h3>
+        <p class="meeting-text">집현전21의 안정적인 운영 기반 마련과 지속적인 학술·공익활동을 위하여 임원 및 일반회원의 회비제도를 확정하였다.</p>
+        <ul class="meeting-list"><li>임원: 연회비제</li><li>일반회원: 월회비제</li></ul>
+        <p class="meeting-text">확정된 회비제도는 2027년 1월부터 시행하며, 세부 사항은 별도로 안내하기로 하였다.</p>
+        <div class="meeting-highlight"><h4 class="meeting-highlight__title">의결 결과</h4><p class="meeting-highlight__text">만장일치 가결</p></div>
+      </section>
+      <section class="meeting-block">
+        <h2 class="meeting-heading">4. 소통과 화합의 시간</h2>
+        <p class="meeting-text">이날 정기회의에 앞서 참석 임원들은 함께 식사하며 친목을 도모하고, 집현전21의 발전을 위한 소통과 화합의 시간을 가졌다.</p>
+        <figure class="meeting-photo"><img src="./assets/meeting-20261127-04.jpg" alt="소통과 화합의 시간을 갖는 집현전21 임원진" loading="lazy"><figcaption class="meeting-photo__caption">소통과 화합의 시간을 갖는 집현전21 임원진</figcaption></figure>
+        <p class="meeting-text">이번 정기회의는 집현전21의 조직적 기반을 강화하고, 학술활동 및 회원제도의 내실을 다지는 뜻깊은 자리였다.</p>
+        <p class="meeting-text">집현전21은 앞으로도 각 분야 전문가들의 지혜와 경험을 바탕으로 공공의 가치를 실현해 나갈 것이다.</p>
+      </section>
+      <div class="meeting-signature">집현전21 JIPHYEONJEON21<br><strong>지혜를 공공의 가치로 확산</strong><br>지혜와 실천으로 미래를 열어가는 공공 지식공동체</div>
+      <p class="meeting-caption">2026년 11월 27일 | 집현전21 사무국</p>
+    </article></div></div></section>
+  </main>
+  <div id="siteFooter"></div>
+  <button class="to-top" type="button" aria-label="맨 위로">↑</button>
+</body>
+</html>
