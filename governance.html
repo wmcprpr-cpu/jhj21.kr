@@ -216,7 +216,8 @@
 
     .orgchart{
       display:block;
-      min-width:1200px;
+      width:100%;
+      min-width:1000px;
       height:auto;
     }
 
@@ -464,109 +465,84 @@
           </div>
 
           <div class="chart-scroll">
-            <svg class="orgchart" viewBox="0 0 1200 860" width="1200" height="860" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="집현전21 조직도">
-              <defs>
-                <style>
-                  .box{fill:#fff;stroke:rgba(11,23,54,.18);stroke-width:2}
-                  .boxSoft{fill:rgba(11,23,54,.03);stroke:rgba(11,23,54,.14);stroke-width:2}
-                  .boxGold{fill:rgba(186,159,101,.10);stroke:rgba(186,159,101,.42);stroke-width:2}
-                  .tag{
-                    font:800 12px ui-sans-serif,system-ui;
-                    fill:rgba(11,23,54,.72);
-                    letter-spacing:.12em;
-                    text-anchor:middle;
-                  }
-                  .title{
-                    font:800 24px ui-sans-serif,system-ui;
-                    fill:rgba(11,23,54,.96);
-                    text-anchor:middle;
-                  }
-                  .desc{
-                    font:600 14px ui-sans-serif,system-ui;
-                    fill:rgba(15,23,42,.74);
-                    text-anchor:middle;
-                  }
-                  .line{stroke:rgba(11,23,54,.28);stroke-width:2;fill:none}
-                  .dot{fill:rgba(11,23,54,.45)}
-                </style>
-                <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
-                  <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="rgba(11,23,54,.18)"/>
-                </filter>
-              </defs>
-
-              <rect x="90" y="50" width="300" height="94" rx="18" class="boxSoft" filter="url(#shadow)"/>
-              <text x="240" y="82" class="tag">HONORARY</text>
-              <text x="240" y="124" class="title">명예회장</text>
-
-              <rect x="450" y="36" width="300" height="108" rx="18" class="boxGold" filter="url(#shadow)"/>
-              <text x="600" y="70" class="tag">ADVISORY BOARD</text>
-              <text x="600" y="106" class="title">자문위원회</text>
-              <text x="600" y="130" class="desc">전문가 자문 · 정책 및 운영 방향 지원</text>
-
-              <rect x="810" y="50" width="300" height="94" rx="18" class="boxSoft" filter="url(#shadow)"/>
-              <text x="960" y="82" class="tag">CHAIR</text>
-              <text x="960" y="124" class="title">이사장</text>
-
-              <path class="line" d="M 600 144 L 600 188" />
-              <circle cx="600" cy="188" r="5" class="dot"/>
-
-              <rect x="450" y="188" width="300" height="102" rx="18" class="box" filter="url(#shadow)"/>
-              <text x="600" y="222" class="tag">PRESIDENT</text>
-              <text x="600" y="258" class="title">회장</text>
-              <text x="600" y="282" class="desc">단체 대표 · 업무 총괄 · 총회 및 이사회 의장</text>
-
-              <rect x="90" y="208" width="300" height="102" rx="18" class="box" filter="url(#shadow)"/>
-              <text x="240" y="242" class="tag">BOARD</text>
-              <text x="240" y="278" class="title">이사회</text>
-              <text x="240" y="302" class="desc">사업 승인 · 예산 심의 · 주요 의결</text>
-
-              <rect x="810" y="208" width="300" height="102" rx="18" class="box" filter="url(#shadow)"/>
-              <text x="960" y="242" class="tag">AUDIT</text>
-              <text x="960" y="278" class="title">감사</text>
-              <text x="960" y="302" class="desc">회계 및 운영 감사 · 시정 요구</text>
-
-              <path class="line" d="M 450 239 L 390 250" />
-              <path class="line" d="M 750 239 L 810 250" />
-
-              <path class="line" d="M 600 290 L 600 350" />
-              <circle cx="600" cy="350" r="5" class="dot"/>
-
-              <rect x="330" y="350" width="540" height="108" rx="18" class="boxSoft" filter="url(#shadow)"/>
-              <text x="600" y="384" class="tag">SECRETARIAT</text>
-              <text x="600" y="420" class="title">사무국</text>
-              <text x="600" y="444" class="desc">실장 1명 · 행정 간사 2명 (기본 운영조직)</text>
-
-              <path class="line" d="M 600 458 L 600 520" />
-              <circle cx="600" cy="520" r="5" class="dot"/>
-
-              <rect x="70" y="540" width="320" height="72" rx="18" class="box"/>
-              <text x="230" y="584" class="title" style="font-size:18px">사회통합·정책연구위원회</text>
-
-              <rect x="70" y="630" width="320" height="72" rx="18" class="box"/>
-              <text x="230" y="674" class="title" style="font-size:18px">문화예술보존·홍보위원회</text>
-
-              <rect x="70" y="720" width="320" height="72" rx="18" class="box"/>
-              <text x="230" y="764" class="title" style="font-size:18px">가족·공동체회복위원회</text>
-
-              <rect x="440" y="540" width="320" height="72" rx="18" class="boxGold"/>
-              <text x="600" y="584" class="title" style="font-size:18px">학술연구·지식교류위원회</text>
-
-              <rect x="440" y="630" width="320" height="72" rx="18" class="boxGold"/>
-              <text x="600" y="674" class="title" style="font-size:18px">환경·기후정책연구위원회</text>
-
-              <rect x="440" y="720" width="320" height="72" rx="18" class="boxGold"/>
-              <text x="600" y="760" class="title" style="font-size:16px">복지실천·사회공헌위원회</text>
-
-              <rect x="810" y="540" width="320" height="72" rx="18" class="box"/>
-              <text x="970" y="584" class="title" style="font-size:18px">AI·디지털지식혁신위원회</text>
-
-              <rect x="810" y="630" width="320" height="72" rx="18" class="box"/>
-              <text x="970" y="674" class="title" style="font-size:18px">건강·웰빙연구위원회</text>
-
-              <rect x="810" y="720" width="320" height="72" rx="18" class="box"/>
-              <text x="970" y="750" class="title" style="font-size:15px">국제협력 / 홍보·브랜드</text>
-              <text x="970" y="772" class="title" style="font-size:15px">/ 재정·운영</text>
-            </svg>
+            <svg class="orgchart" viewBox="0 0 1200 1120" width="1200" height="1120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="집현전21 최신 조직도">
+              <style>.jline{stroke:#aab2c2;stroke-width:2;fill:none}.jtitle{font:700 21px system-ui,sans-serif;text-anchor:middle;fill:#0b1736}.jname{font:500 19px system-ui,sans-serif;text-anchor:middle;fill:#334155}.jwhite{fill:#fff}</style>
+              <path class="jline" d="M600 100 V205"/>
+              <path class="jline" d="M600 150 H370 M600 150 H830" stroke-dasharray="6 5"/>
+              <path class="jline" d="M600 285 V315 H300 V335 M600 315 H900 V335"/>
+              <path class="jline" d="M600 315 V455"/>
+              <path class="jline" d="M600 435 H370 M600 435 H830" stroke-dasharray="6 5"/>
+              <path class="jline" d="M600 505 V535 H155 V555 M600 535 H1045 V555 M450 535 V555 M750 535 V555"/>
+              <path class="jline" d="M600 505 V860 M600 920 V930 H450 V940 M600 930 H750 V940"/>
+              <rect x="450" y="20" width="300" height="80" rx="16" fill="#0b1736" stroke="#cbd2de" stroke-width="1.5"/>
+              <text x="600.0" y="52" class="jtitle jwhite">이사장</text>
+              <text x="600.0" y="80" class="jname jwhite">임기환 박사</text>
+              <rect x="30" y="110" width="340" height="80" rx="16" fill="#f7f2e8" stroke="#b99f65" stroke-width="1.5"/>
+              <text x="200.0" y="142" class="jtitle">명예회장</text>
+              <text x="200.0" y="170" class="jname">전병태 박사 · 김구철 박사</text>
+              <rect x="830" y="110" width="340" height="80" rx="16" fill="#f7f2e8" stroke="#b99f65" stroke-width="1.5"/>
+              <text x="1000.0" y="142" class="jtitle">고문</text>
+              <text x="1000.0" y="170" class="jname">김수길 박사 · 박상문 박사</text>
+              <rect x="450" y="205" width="300" height="80" rx="16" fill="#0b1736" stroke="#cbd2de" stroke-width="1.5"/>
+              <text x="600.0" y="237" class="jtitle jwhite">회장</text>
+              <text x="600.0" y="265" class="jname jwhite">이승언 박사</text>
+              <rect x="80" y="335" width="440" height="80" rx="16" fill="#f7f2e8" stroke="#b99f65" stroke-width="1.5"/>
+              <text x="300.0" y="367" class="jtitle">수석부회장</text>
+              <text x="300.0" y="395" class="jname">임광선 박사 · 박스란 교수</text>
+              <rect x="680" y="335" width="440" height="80" rx="16" fill="#f7f2e8" stroke="#b99f65" stroke-width="1.5"/>
+              <text x="900.0" y="367" class="jtitle">부회장</text>
+              <text x="900.0" y="395" class="jname">이진호 박사 · 이성래 박사</text>
+              <rect x="30" y="420" width="340" height="60" rx="16" fill="#fff" stroke="#cbd2de" stroke-width="1.5"/>
+              <text x="200.0" y="457.0" class="jtitle">이사회</text>
+              <rect x="830" y="420" width="340" height="60" rx="16" fill="#fff" stroke="#cbd2de" stroke-width="1.5"/>
+              <text x="1000.0" y="457.0" class="jtitle">자문위원회</text>
+              <rect x="450" y="455" width="300" height="50" rx="16" fill="#f7f2e8" stroke="#b99f65" stroke-width="1.5"/>
+              <text x="600.0" y="487.0" class="jtitle">전문위원회</text>
+              <rect x="20" y="555" width="270" height="80" rx="16" fill="#fff" stroke="#cbd2de" stroke-width="1.5"/>
+              <text x="155.0" y="587" class="jtitle">재무위원장</text>
+              <text x="155.0" y="615" class="jname">오연숙 박사</text>
+              <rect x="315" y="555" width="270" height="80" rx="16" fill="#fff" stroke="#cbd2de" stroke-width="1.5"/>
+              <text x="450.0" y="587" class="jtitle">사회복지위원장</text>
+              <text x="450.0" y="615" class="jname">김정옥 박사</text>
+              <rect x="615" y="555" width="270" height="80" rx="16" fill="#fff" stroke="#cbd2de" stroke-width="1.5"/>
+              <text x="750.0" y="587" class="jtitle">법률위원장</text>
+              <text x="750.0" y="615" class="jname">이철진 박사</text>
+              <rect x="910" y="555" width="270" height="80" rx="16" fill="#fff" stroke="#cbd2de" stroke-width="1.5"/>
+              <text x="1045.0" y="587" class="jtitle">교육위원장</text>
+              <text x="1045.0" y="615" class="jname">홍민희 박사</text>
+              <rect x="20" y="665" width="270" height="80" rx="16" fill="#fff" stroke="#cbd2de" stroke-width="1.5"/>
+              <text x="155.0" y="697" class="jtitle">대외협력위원장</text>
+              <text x="155.0" y="725" class="jname">김진권 박사</text>
+              <rect x="315" y="665" width="270" height="80" rx="16" fill="#fff" stroke="#cbd2de" stroke-width="1.5"/>
+              <text x="450.0" y="697" class="jtitle">시니어대책위원장</text>
+              <text x="450.0" y="725" class="jname">문상목 박사</text>
+              <rect x="615" y="665" width="270" height="80" rx="16" fill="#fff" stroke="#cbd2de" stroke-width="1.5"/>
+              <text x="750.0" y="697" class="jtitle">감사위원장</text>
+              <text x="750.0" y="725" class="jname">최환열 박사</text>
+              <rect x="910" y="665" width="270" height="80" rx="16" fill="#fff" stroke="#cbd2de" stroke-width="1.5"/>
+              <text x="1045.0" y="697" class="jtitle">환경개발위원장</text>
+              <text x="1045.0" y="725" class="jname">이준택 박사</text>
+              <rect x="20" y="775" width="270" height="80" rx="16" fill="#fff" stroke="#cbd2de" stroke-width="1.5"/>
+              <text x="155.0" y="807" class="jtitle">문화예술위원장</text>
+              <text x="155.0" y="835" class="jname">임영란 박사</text>
+              <rect x="315" y="775" width="270" height="80" rx="16" fill="#fff" stroke="#cbd2de" stroke-width="1.5"/>
+              <text x="450.0" y="807" class="jtitle">홍보위원장</text>
+              <text x="450.0" y="835" class="jname">강광민 박사</text>
+              <rect x="615" y="775" width="270" height="80" rx="16" fill="#fff" stroke="#cbd2de" stroke-width="1.5"/>
+              <text x="750.0" y="807" class="jtitle">AI미래개발위원장</text>
+              <text x="750.0" y="835" class="jname">유준형 박사</text>
+              <rect x="910" y="775" width="270" height="80" rx="16" fill="#fff" stroke="#cbd2de" stroke-width="1.5"/>
+              <text x="1045.0" y="807" class="jtitle">커뮤니티위원장</text>
+              <text x="1045.0" y="835" class="jname">신원향 교수</text>
+              <rect x="450" y="860" width="300" height="60" rx="16" fill="#f7f2e8" stroke="#b99f65" stroke-width="1.5"/>
+              <text x="600.0" y="897.0" class="jtitle">사무국</text>
+              <rect x="315" y="940" width="270" height="80" rx="16" fill="#fff" stroke="#cbd2de" stroke-width="1.5"/>
+              <text x="450.0" y="972" class="jtitle">사무국장</text>
+              <text x="450.0" y="1000" class="jname">전해동</text>
+              <rect x="615" y="940" width="270" height="80" rx="16" fill="#fff" stroke="#cbd2de" stroke-width="1.5"/>
+              <text x="750.0" y="972" class="jtitle">실장</text>
+              <text x="750.0" y="1000" class="jname">배희섭</text>
+              </svg>
           </div>
         </div>
 
@@ -591,7 +567,7 @@
             <div class="gov-card__badge">Operations</div>
             <h3 class="gov-card__title">사무국</h3>
             <p class="gov-card__text">
-              실장과 행정 간사를 중심으로 단체 운영과 문서, 회의, 대외 협력 등의 실무를 담당합니다.
+              사무국장과 실장을 중심으로 단체 운영과 문서, 회의, 대외 협력 등의 실무를 담당합니다.
             </p>
           </article>
         </div>
