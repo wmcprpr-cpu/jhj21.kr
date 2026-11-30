@@ -10,8 +10,8 @@
 
   <!-- 기본 SEO -->
   <title>기관소개 | 집현전21</title>
-  <meta name="description" content="집현전21의 기관소개, 회장 인사말, 이사장 인사말, 정체성, 운영 원칙, 역대 회장, 연구위원을 안내합니다.">
-  <meta name="keywords" content="집현전21, 기관소개, 회장 인사말, 이사장 인사말, 정체성, 운영 원칙, 역대 회장, 연구위원, 싱크탱크, 지식공동체">
+  <meta name="description" content="집현전21의 기관소개, 회장 인사말, 이사장 인사말, 정체성, 운영 원칙, 역대 회장, 임원 및 전문위원회을 안내합니다.">
+  <meta name="keywords" content="집현전21, 기관소개, 회장 인사말, 이사장 인사말, 정체성, 운영 원칙, 역대 회장, 임원 및 전문위원회, 싱크탱크, 지식공동체">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="theme-color" content="#0b1736">
   <meta name="author" content="집현전21">
@@ -22,7 +22,7 @@
   <meta property="og:locale" content="ko_KR">
   <meta property="og:site_name" content="집현전21">
   <meta property="og:title" content="기관소개 | 집현전21">
-  <meta property="og:description" content="집현전21의 기관소개, 회장 인사말, 이사장 인사말, 정체성, 운영 원칙, 역대 회장, 연구위원을 안내합니다.">
+  <meta property="og:description" content="집현전21의 기관소개, 회장 인사말, 이사장 인사말, 정체성, 운영 원칙, 역대 회장, 임원 및 전문위원회을 안내합니다.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://jhj21.kr/about.html">
   <meta property="og:image" content="https://jhj21.kr/assets/icon-512.png?v=20260321-1">
@@ -34,7 +34,7 @@
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="기관소개 | 집현전21">
-  <meta name="twitter:description" content="집현전21의 기관소개, 회장 인사말, 정체성, 운영 원칙, 연구위원을 안내합니다.">
+  <meta name="twitter:description" content="집현전21의 기관소개, 회장 인사말, 정체성, 운영 원칙, 임원 및 전문위원회을 안내합니다.">
   <meta name="twitter:image" content="https://jhj21.kr/assets/icon-512.png?v=20260321-1">
 
   <!-- 앱 / 아이콘 -->
@@ -55,7 +55,7 @@
     "@type": "WebPage",
     "name": "기관소개 | 집현전21",
     "url": "https://jhj21.kr/about.html",
-    "description": "집현전21의 기관소개, 회장 인사말, 이사장 인사말, 정체성, 운영 원칙, 역대 회장, 연구위원을 안내합니다.",
+    "description": "집현전21의 기관소개, 회장 인사말, 이사장 인사말, 정체성, 운영 원칙, 역대 회장, 임원 및 전문위원회을 안내합니다.",
     "inLanguage": "ko-KR",
     "isPartOf": {
       "@type": "WebSite",
@@ -552,6 +552,23 @@
     .profile-link-wrap{text-align:center;margin:0 0 18px;}
     .profile-link{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:44px;padding:0 22px;box-sizing:border-box;border:1px solid #ba9f65;border-radius:9px;background:#0b1736;color:#f1dfb5;text-decoration:none;font-size:15px;font-weight:700;}
     .profile-link:hover,.profile-link:focus-visible{background:#20365a;color:#fff;outline:2px solid #ba9f65;outline-offset:3px;}
+
+    /* 임원 소개: 기존 카드 디자인 유지, 그룹별 구분 */
+    .officer-group{position:relative;z-index:2;}
+    .officer-group + .officer-group{margin-top:32px;padding-top:26px;border-top:1px solid var(--line);}
+    .officer-group__title{margin:0 0 18px;color:var(--navy);font-size:24px;font-weight:800;}
+    .officers-wrap .fellow-card{box-sizing:border-box;min-width:0;overflow-wrap:anywhere;}
+    .officers-wrap .fellow-photo{max-width:100%;}
+    .officers-wrap .fellow-role{max-width:100%;box-sizing:border-box;line-height:1.4;padding:6px 10px;}
+    @media(max-width:640px){
+      .officers-wrap{padding:14px;}
+      .officers-wrap .fellows-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;}
+      .officers-wrap .fellow-card{padding:14px 8px;border-radius:16px;}
+      .officers-wrap .fellow-photo{width:100px;height:125px;}
+      .officers-wrap .fellow-name{font-size:17px;}
+      .officers-wrap .fellow-role{font-size:12px;}
+      .officer-group__title{font-size:21px;}
+    }
   </style>
 </head>
 <body>
@@ -603,22 +620,10 @@
 
               <ul class="leaders-swipe-card__bio">
                 <li>집현전21 이사장</li>
-                <li>사회복지학 박사</li>
-                <li>행정사(대한행정사회)</li>
-                <li>천주교 암사동 노인대학 설립 및 학장</li>
-                <li>한국노인무료중매센터 소장</li>
-                <li>참소액주주협회 공동대표</li>
                 <li>한미동맹협회 상임고문</li>
-                <li>(주)이노씨엔에스 경영고문</li>
-                <li>(주)인코맥스 고문</li>
-                <li>(주)LQ(전기차 충전기) 부회장</li>
-                <li>문학가 · 현대문학가 · 시인</li>
+                <li>사회복지학 박사</li>
+                <li>천주교 암사동 노인대학 설립 및 학장</li>
                 <li>한국나눔문학회 회장 · 물레문학회 총무이사</li>
-                <li>강동문학회 감사 · 한국문학회 감사</li>
-                <li>문예사조 시인 · 고문</li>
-                <li>부패방지위원회 공모상(2003)</li>
-                <li>서울시 수필 우수상(2004)</li>
-                <li>동부화재 연도대상(2005)</li>
               </ul>
 
               <div class="profile-link-wrap"><a class="profile-link" href="./profile-im.html">상세 프로필 <span aria-hidden="true">›</span></a></div>
@@ -867,35 +872,162 @@
     <section class="about-section" id="fellows">
       <div class="container">
         <div class="about-section__head">
-          <h2 class="about-section__title">연구위원</h2>
-          <p class="about-section__desc">
-            집현전21은 다양한 분야의 전문성과 경험을 갖춘 연구위원들과 함께 공익 연구와 정책 제안을 수행합니다.
-          </p>
+          <h2 class="about-section__title">임원 및 전문위원회 소개</h2>
+          <p class="about-section__desc">집현전21의 운영과 공익 연구를 함께 이끌어가는 임원 및 전문위원회를 소개합니다.</p>
         </div>
-
-        <div class="fellows-wrap">
-          <div class="fellows-grid">
-            <article class="fellow-card"><div class="fellow-photo"><div class="fellow-photo__placeholder" aria-hidden="true"></div></div><div class="fellow-role">연구위원</div><h3 class="fellow-name">이름 입력</h3><p class="fellow-title">직책 입력</p><p class="fellow-field">전문분야 입력</p></article>
-            <article class="fellow-card"><div class="fellow-photo"><div class="fellow-photo__placeholder" aria-hidden="true"></div></div><div class="fellow-role">연구위원</div><h3 class="fellow-name">이름 입력</h3><p class="fellow-title">직책 입력</p><p class="fellow-field">전문분야 입력</p></article>
-            <article class="fellow-card"><div class="fellow-photo"><div class="fellow-photo__placeholder" aria-hidden="true"></div></div><div class="fellow-role">연구위원</div><h3 class="fellow-name">이름 입력</h3><p class="fellow-title">직책 입력</p><p class="fellow-field">전문분야 입력</p></article>
-            <article class="fellow-card"><div class="fellow-photo"><div class="fellow-photo__placeholder" aria-hidden="true"></div></div><div class="fellow-role">연구위원</div><h3 class="fellow-name">이름 입력</h3><p class="fellow-title">직책 입력</p><p class="fellow-field">전문분야 입력</p></article>
-            <article class="fellow-card"><div class="fellow-photo"><div class="fellow-photo__placeholder" aria-hidden="true"></div></div><div class="fellow-role">연구위원</div><h3 class="fellow-name">이름 입력</h3><p class="fellow-title">직책 입력</p><p class="fellow-field">전문분야 입력</p></article>
-            <article class="fellow-card"><div class="fellow-photo"><div class="fellow-photo__placeholder" aria-hidden="true"></div></div><div class="fellow-role">연구위원</div><h3 class="fellow-name">이름 입력</h3><p class="fellow-title">직책 입력</p><p class="fellow-field">전문분야 입력</p></article>
-            <article class="fellow-card"><div class="fellow-photo"><div class="fellow-photo__placeholder" aria-hidden="true"></div></div><div class="fellow-role">연구위원</div><h3 class="fellow-name">이름 입력</h3><p class="fellow-title">직책 입력</p><p class="fellow-field">전문분야 입력</p></article>
-            <article class="fellow-card"><div class="fellow-photo"><div class="fellow-photo__placeholder" aria-hidden="true"></div></div><div class="fellow-role">연구위원</div><h3 class="fellow-name">이름 입력</h3><p class="fellow-title">직책 입력</p><p class="fellow-field">전문분야 입력</p></article>
-            <article class="fellow-card"><div class="fellow-photo"><div class="fellow-photo__placeholder" aria-hidden="true"></div></div><div class="fellow-role">연구위원</div><h3 class="fellow-name">이름 입력</h3><p class="fellow-title">직책 입력</p><p class="fellow-field">전문분야 입력</p></article>
-            <article class="fellow-card"><div class="fellow-photo"><div class="fellow-photo__placeholder" aria-hidden="true"></div></div><div class="fellow-role">연구위원</div><h3 class="fellow-name">이름 입력</h3><p class="fellow-title">직책 입력</p><p class="fellow-field">전문분야 입력</p></article>
-            <article class="fellow-card"><div class="fellow-photo"><div class="fellow-photo__placeholder" aria-hidden="true"></div></div><div class="fellow-role">연구위원</div><h3 class="fellow-name">이름 입력</h3><p class="fellow-title">직책 입력</p><p class="fellow-field">전문분야 입력</p></article>
-            <article class="fellow-card"><div class="fellow-photo"><div class="fellow-photo__placeholder" aria-hidden="true"></div></div><div class="fellow-role">연구위원</div><h3 class="fellow-name">이름 입력</h3><p class="fellow-title">직책 입력</p><p class="fellow-field">전문분야 입력</p></article>
-          </div>
-
-          <div class="fellows-note">
-            <h3 class="fellows-note__title">안내</h3>
-            <p class="fellows-note__text">
-              현재 영역은 연구위원 12명의 프로필을 배치할 수 있도록 설계된 구조입니다.
-              실제 사진과 이름, 직책, 전문분야는 확정 명단에 따라 반영하시면 됩니다.
-            </p>
-          </div>
+        <div class="fellows-wrap officers-wrap">
+          <section class="officer-group">
+            <h3 class="officer-group__title">명예회장 및 고문</h3>
+            <div class="fellows-grid">
+              <article class="fellow-card">
+                <div class="fellow-photo"><img src="./assets/byung-tae-jeon.jpg?v=20260326-1" alt="전병태 박사" loading="lazy"></div>
+                <div class="fellow-role">명예회장</div>
+                <h4 class="fellow-name">전병태 박사</h4>
+                <!-- 주요 약력 및 상세 프로필 링크는 자료 확인 후 추가 -->
+              </article>
+              <article class="fellow-card">
+                <div class="fellow-photo"><div class="fellow-photo__placeholder" aria-hidden="true"></div></div>
+                <div class="fellow-role">명예회장</div>
+                <h4 class="fellow-name">김구철 박사</h4>
+                <!-- 주요 약력 및 상세 프로필 링크는 자료 확인 후 추가 -->
+              </article>
+              <article class="fellow-card">
+                <div class="fellow-photo"><div class="fellow-photo__placeholder" aria-hidden="true"></div></div>
+                <div class="fellow-role">고문</div>
+                <h4 class="fellow-name">김수길 박사</h4>
+                <!-- 주요 약력 및 상세 프로필 링크는 자료 확인 후 추가 -->
+              </article>
+              <article class="fellow-card">
+                <div class="fellow-photo"><div class="fellow-photo__placeholder" aria-hidden="true"></div></div>
+                <div class="fellow-role">고문</div>
+                <h4 class="fellow-name">박상문 박사</h4>
+                <!-- 주요 약력 및 상세 프로필 링크는 자료 확인 후 추가 -->
+              </article>
+            </div>
+          </section>
+          <section class="officer-group">
+            <h3 class="officer-group__title">회장단</h3>
+            <div class="fellows-grid">
+              <article class="fellow-card">
+                <div class="fellow-photo"><div class="fellow-photo__placeholder" aria-hidden="true"></div></div>
+                <div class="fellow-role">수석부회장</div>
+                <h4 class="fellow-name">임광선 박사</h4>
+                <!-- 주요 약력 및 상세 프로필 링크는 자료 확인 후 추가 -->
+              </article>
+              <article class="fellow-card">
+                <div class="fellow-photo"><div class="fellow-photo__placeholder" aria-hidden="true"></div></div>
+                <div class="fellow-role">수석부회장</div>
+                <h4 class="fellow-name">박스란 교수</h4>
+                <!-- 주요 약력 및 상세 프로필 링크는 자료 확인 후 추가 -->
+              </article>
+              <article class="fellow-card">
+                <div class="fellow-photo"><div class="fellow-photo__placeholder" aria-hidden="true"></div></div>
+                <div class="fellow-role">부회장</div>
+                <h4 class="fellow-name">이진호 박사</h4>
+                <!-- 주요 약력 및 상세 프로필 링크는 자료 확인 후 추가 -->
+              </article>
+              <article class="fellow-card">
+                <div class="fellow-photo"><div class="fellow-photo__placeholder" aria-hidden="true"></div></div>
+                <div class="fellow-role">부회장</div>
+                <h4 class="fellow-name">이성래 박사</h4>
+                <!-- 주요 약력 및 상세 프로필 링크는 자료 확인 후 추가 -->
+              </article>
+            </div>
+          </section>
+          <section class="officer-group">
+            <h3 class="officer-group__title">전문위원회</h3>
+            <div class="fellows-grid">
+              <article class="fellow-card">
+                <div class="fellow-photo"><div class="fellow-photo__placeholder" aria-hidden="true"></div></div>
+                <div class="fellow-role">재무위원장</div>
+                <h4 class="fellow-name">오연숙 박사</h4>
+                <!-- 주요 약력 및 상세 프로필 링크는 자료 확인 후 추가 -->
+              </article>
+              <article class="fellow-card">
+                <div class="fellow-photo"><div class="fellow-photo__placeholder" aria-hidden="true"></div></div>
+                <div class="fellow-role">사회복지위원장</div>
+                <h4 class="fellow-name">김정옥 박사</h4>
+                <!-- 주요 약력 및 상세 프로필 링크는 자료 확인 후 추가 -->
+              </article>
+              <article class="fellow-card">
+                <div class="fellow-photo"><div class="fellow-photo__placeholder" aria-hidden="true"></div></div>
+                <div class="fellow-role">법률위원장</div>
+                <h4 class="fellow-name">이철진 박사</h4>
+                <!-- 주요 약력 및 상세 프로필 링크는 자료 확인 후 추가 -->
+              </article>
+              <article class="fellow-card">
+                <div class="fellow-photo"><div class="fellow-photo__placeholder" aria-hidden="true"></div></div>
+                <div class="fellow-role">교육위원장</div>
+                <h4 class="fellow-name">홍민희 박사</h4>
+                <!-- 주요 약력 및 상세 프로필 링크는 자료 확인 후 추가 -->
+              </article>
+              <article class="fellow-card">
+                <div class="fellow-photo"><div class="fellow-photo__placeholder" aria-hidden="true"></div></div>
+                <div class="fellow-role">대외협력위원장</div>
+                <h4 class="fellow-name">김진권 박사</h4>
+                <!-- 주요 약력 및 상세 프로필 링크는 자료 확인 후 추가 -->
+              </article>
+              <article class="fellow-card">
+                <div class="fellow-photo"><div class="fellow-photo__placeholder" aria-hidden="true"></div></div>
+                <div class="fellow-role">시니어대책위원장</div>
+                <h4 class="fellow-name">문상목 박사</h4>
+                <!-- 주요 약력 및 상세 프로필 링크는 자료 확인 후 추가 -->
+              </article>
+              <article class="fellow-card">
+                <div class="fellow-photo"><div class="fellow-photo__placeholder" aria-hidden="true"></div></div>
+                <div class="fellow-role">감사위원장</div>
+                <h4 class="fellow-name">최환열 박사</h4>
+                <!-- 주요 약력 및 상세 프로필 링크는 자료 확인 후 추가 -->
+              </article>
+              <article class="fellow-card">
+                <div class="fellow-photo"><div class="fellow-photo__placeholder" aria-hidden="true"></div></div>
+                <div class="fellow-role">환경개발위원장</div>
+                <h4 class="fellow-name">이준택 박사</h4>
+                <!-- 주요 약력 및 상세 프로필 링크는 자료 확인 후 추가 -->
+              </article>
+              <article class="fellow-card">
+                <div class="fellow-photo"><div class="fellow-photo__placeholder" aria-hidden="true"></div></div>
+                <div class="fellow-role">문화예술위원장</div>
+                <h4 class="fellow-name">임영란 박사</h4>
+                <!-- 주요 약력 및 상세 프로필 링크는 자료 확인 후 추가 -->
+              </article>
+              <article class="fellow-card">
+                <div class="fellow-photo"><div class="fellow-photo__placeholder" aria-hidden="true"></div></div>
+                <div class="fellow-role">홍보위원장</div>
+                <h4 class="fellow-name">강광민 박사</h4>
+                <!-- 주요 약력 및 상세 프로필 링크는 자료 확인 후 추가 -->
+              </article>
+              <article class="fellow-card">
+                <div class="fellow-photo"><div class="fellow-photo__placeholder" aria-hidden="true"></div></div>
+                <div class="fellow-role">AI미래개발위원장</div>
+                <h4 class="fellow-name">유준형 박사</h4>
+                <!-- 주요 약력 및 상세 프로필 링크는 자료 확인 후 추가 -->
+              </article>
+              <article class="fellow-card">
+                <div class="fellow-photo"><div class="fellow-photo__placeholder" aria-hidden="true"></div></div>
+                <div class="fellow-role">커뮤니티위원장</div>
+                <h4 class="fellow-name">신원향 교수</h4>
+                <!-- 주요 약력 및 상세 프로필 링크는 자료 확인 후 추가 -->
+              </article>
+            </div>
+          </section>
+          <section class="officer-group">
+            <h3 class="officer-group__title">사무국</h3>
+            <div class="fellows-grid">
+              <article class="fellow-card">
+                <div class="fellow-photo"><div class="fellow-photo__placeholder" aria-hidden="true"></div></div>
+                <div class="fellow-role">사무국장</div>
+                <h4 class="fellow-name">전해동</h4>
+                <!-- 주요 약력 및 상세 프로필 링크는 자료 확인 후 추가 -->
+              </article>
+              <article class="fellow-card">
+                <div class="fellow-photo"><div class="fellow-photo__placeholder" aria-hidden="true"></div></div>
+                <div class="fellow-role">실장</div>
+                <h4 class="fellow-name">배희섭</h4>
+                <!-- 주요 약력 및 상세 프로필 링크는 자료 확인 후 추가 -->
+              </article>
+            </div>
+          </section>
         </div>
       </div>
     </section>
@@ -906,7 +1038,7 @@
           <h2 class="about-section__title">집현전21 기관소개</h2>
           <p class="about-section__desc">
             집현전21은 공공성, 신뢰, 실천, 협력을 핵심 원칙으로 삼는 싱크탱크형 지식 공동체입니다.
-            집현전21은 회장 인사말, 이사장 인사말, 역대 회장 소개, 정체성, 운영 원칙, 연구위원 구성을 통해
+            집현전21은 회장 인사말, 이사장 인사말, 역대 회장 소개, 정체성, 운영 원칙, 임원 및 전문위원회 구성을 통해
             공익 연구와 지식 확산의 방향을 제시합니다.
           </p>
         </div>
@@ -922,7 +1054,7 @@
       <h2>기관소개 | 집현전21</h2>
       <p>
         집현전21은 공공의 가치를 중심으로 연구와 실천을 연결하는 싱크탱크형 지식 공동체입니다.
-        본 페이지에서는 집현전21의 회장 인사말, 이사장 인사말, 정체성, 운영 원칙, 역대 회장, 연구위원 구성을 안내합니다.
+        본 페이지에서는 집현전21의 회장 인사말, 이사장 인사말, 정체성, 운영 원칙, 역대 회장, 임원 및 전문위원회 구성을 안내합니다.
       </p>
     </section>
   </noscript>
