@@ -11,7 +11,7 @@
   <!-- 기본 SEO -->
   <title>집현전21이란? | 집현전21</title>
   <meta name="description" content="집현전21의 설립취지, 비전과 미션, 핵심 가치 및 활동 방식을 소개합니다.">
-  <meta name="keywords" content="집현전21, 기관소개, 회장 인사말, 이사장 인사말, 정체성, 운영 원칙, 역대 회장, 임원 및 전문위원회, 싱크탱크, 지식공동체">
+  <meta name="keywords" content="집현전21, 세종대왕, 집현전, 애민정신, 창조정신, 공공성, 학술연구, 싱크탱크, 지식공동체">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="theme-color" content="#0b1736">
   <meta name="author" content="집현전21">
@@ -569,7 +569,27 @@
       .officers-wrap .fellow-role{font-size:12px;}
       .officer-group__title{font-size:21px;}
     }
+  
+    /* Intro page: standalone color and responsive layout */
+    #mainContent { --navy:#0b1736; --navy2:#20365b; --muted:#526071; --line:#dce2ea; --gold:#a58b50; --shadow:0 6px 24px rgba(11,23,54,.06); }
+    #mainContent, #mainContent * { box-sizing:border-box; }
+    #mainContent .container { width:100%; max-width:1200px; margin-inline:auto; padding-inline:24px; }
+    #mainContent .about-grid { grid-template-columns:repeat(2,minmax(0,1fr)); align-items:stretch; }
+    #mainContent .about-grid > article { height:auto; min-width:0; padding:26px; }
+    #mainContent .about-highlight { background:#0b1736; background:linear-gradient(135deg,#0b1736,#20365b); color:#fff; }
+    #mainContent .about-highlight__title, #mainContent .about-highlight__eyebrow { color:#fff; }
+    #mainContent .about-card__title, #mainContent .about-highlight__title { font-size:clamp(21px,2.2vw,28px); line-height:1.5; margin-bottom:0; word-break:keep-all; overflow-wrap:anywhere; }
+    #mainContent .intro-card-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; }
+    #mainContent .intro-card-grid > article { min-width:0; word-break:keep-all; overflow-wrap:anywhere; }
+    #mainContent .flow-card__title { font-size:20px; }
+    @media(max-width:800px){ #mainContent .intro-card-grid {grid-template-columns:repeat(2,minmax(0,1fr));} #mainContent .about-grid {grid-template-columns:1fr;} }
+    @media(max-width:520px){ #mainContent .container {padding-inline:16px;} #mainContent .intro-card-grid {grid-template-columns:1fr;} #mainContent .about-section {padding:40px 0;} #mainContent .about-section__title {font-size:28px;} }
+
   </style>
+
+<style>
+.heritage-layout{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:start;max-width:1100px;margin:auto;line-height:1.95;word-break:keep-all;overflow-wrap:anywhere}.heritage-copy{min-width:0}.heritage-photo{margin:0;min-width:0}.heritage-photo img{display:block;width:100%;height:auto;border-radius:14px}.heritage-photo figcaption{padding:12px 0;color:#34435a;font-size:14px;line-height:1.6}.heritage-photo figcaption p{margin:5px 0}.heritage-photo small{font-size:11px}.heritage-photo a{color:#526071;text-decoration:underline}@media(max-width:760px){.heritage-layout{grid-template-columns:minmax(0,1fr);gap:20px}}
+</style>
 </head>
 <body>
   <a class="skip-link" href="#mainContent">본문 바로가기</a>
@@ -577,127 +597,15 @@
   <div id="siteHeader"></div>
 
   <main id="mainContent">
-<section class="about-hero" style="background:#0b1736;color:white"><div class="container"><h1 class="about-hero__title" style="color:white">집현전21이란?</h1><p style="color:#e4d3aa;font-size:clamp(20px,3vw,30px);font-weight:700">지혜를 공공의 가치로, 지식을 실천의 가치로.</p><p>세종대왕의 애민정신과 창조정신을 계승하는 공공 지식공동체</p><a href="./about.html" style="color:white;text-decoration:underline">임원진 소개</a></div></section><section class="about-section" id="founding"><div class="container"><div class="about-section__head"><h2 class="about-section__title">설립취지</h2></div><article class="about-card" style="padding:clamp(20px,4vw,48px);max-width:960px;margin:auto;line-height:1.95;word-break:keep-all;overflow-wrap:anywhere"><h3 style="color:#0b1736">세종대왕의 애민정신과 창조정신을 계승하여, 지혜와 실천으로 미래를 열어가는 공공 지식공동체</h3><p>집현전은 조선 세종 2년인 1420년, 학문 연구와 인재 양성을 위해 확대·개편된 국가 학술기관으로서 조선의 학문과 문화 발전에 중요한 역할을 담당하였습니다.</p><p>세종대왕께서는 백성을 사랑하는 깊은 애민정신과 시대를 앞서가는 창조적 지혜를 바탕으로 학문과 과학기술을 발전시키셨으며, 특히 독창적이고 과학적인 문자 체계인 훈민정음을 창제하여 백성들이 자신의 뜻을 자유롭게 표현할 수 있는 길을 열어주셨습니다. 이러한 업적은 오늘날까지 대한민국의 문화적 자긍심이자 인류 문자문화의 소중한 유산으로 평가받고 있습니다.</p><p>집현전21은 세종대왕의 애민정신과 창조정신, 그리고 집현전의 학문적 전통을 계승하여 지식과 지혜를 통해 사람과 사회를 이롭게 하고, 대한민국의 문화적 가치와 인문정신을 세계와 나누고자 설립되었습니다.</p><p>오늘날 인류는 급격한 사회 변화와 과학기술의 발전, 인공지능(AI) 시대의 도래, 인구구조의 변화 등 다양한 시대적 과제에 직면해 있습니다. 이러한 변화는 개별 분야의 전문성을 넘어 인간의 존엄과 공동체의 가치를 존중하며, 지속가능한 미래를 함께 만들어가는 통합적 지혜와 협력을 요구하고 있습니다.</p><p>이에 집현전21은 인문학을 중심으로 교육·문화·사회복지·법률·환경·과학기술·인공지능 등 다양한 분야의 전문가와 시민들이 함께 참여하는 열린 지식공동체를 지향합니다.</p><p>특정 정치적·이념적 이해관계에 치우치지 않고 학문적 자율성과 다양성을 존중하며, 서로 다른 지식과 경험을 나누고 자유로운 학술적 교류와 창의적인 연구를 통해 사회에 필요한 실질적인 발전 방안을 모색하고자 합니다.</p><p>또한 참된 학문은 사람과 사회를 이롭게 하는 데 그 가치가 있다는 신념 아래, 지식이 실천으로 이어지고 지혜가 공공의 가치로 확산되는 사회를 만들어가는 데 기여하고자 합니다.</p><p>이를 위해 집현전21은 학술연구와 지식 공유, 인재 양성과 평생교육, 문화예술의 발전과 국제교류, 사회공헌과 공익적 실천을 연결하는 열린 지식 플랫폼으로 발전해 나갈 것입니다.</p><p>나아가 세대와 계층, 학문과 산업, 국가와 문화를 연결하는 소통과 협력의 장을 마련하여 모든 사람이 지식과 문화의 가치를 함께 누리고, 미래세대가 더욱 풍요롭고 지속가능한 삶을 영위할 수 있도록 노력하겠습니다.</p><p>집현전21은 세종대왕의 위대한 정신을 오늘의 시대정신으로 계승하고, 학문과 실천의 조화를 통해 인재 양성, 문화 융성, 사회공헌, 지속가능한 발전, 그리고 인류 공동 번영의 미래를 열어가겠습니다.</p><p style="text-align:right;color:#0b1736"><strong>집현전21 이사장 임기환 박사</strong><br><small>원문 작성 · 홈페이지 게시용 편집안</small></p></article></div></section><section class="about-section about-section--soft">
-      <div class="container">
-        <div class="about-section__head">
-          <h2 class="about-section__title">집현전21 소개</h2>
-          <p class="about-section__desc">
-            집현전21은 지난 역사의 위대한 지성을 바탕으로, 오늘의 사회적 과제를 연구와 실천으로 연결하고자 합니다.
-          </p>
-        </div>
-
-        <div class="about-grid">
-          <article class="about-card">
-            <div class="about-card__badge">Mission</div>
-            <h3 class="about-card__title">지식의 깊이와 실천의 책임</h3>
-            <p class="about-card__text">
-              집현전21은 정책, 사회, 문화, 환경, 가족 등 다양한 분야의 현안을 학문적 엄밀성과
-              공공적 책임을 바탕으로 연구하고, 실질적인 대안과 협력 네트워크로 연결합니다.
-              연구 결과는 보고서, 브리프, 포럼, 교육, 프로젝트의 형태로 사회에 환원됩니다.
-            </p>
-          </article>
-
-          <div class="about-highlight">
-            <div class="about-highlight__eyebrow">Identity</div>
-            <h3 class="about-highlight__title">
-              지혜를 공공의 가치로 확산하는<br>
-              싱크탱크형 지식 공동체
-            </h3>
-            <p class="about-highlight__text">
-              집현전21은 연구를 축적하는 기관에 머무르지 않고,
-              공익과 실천을 향해 지식을 연결하는 플랫폼을 지향합니다.
-              사회적 질문에 답하고, 더 나은 공동체를 위한 지적 토대를 만들어 갑니다.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="about-section" id="identity">
-      <div class="container">
-        <div class="about-section__head">
-          <h2 class="about-section__title">정체성 · 원칙</h2>
-          <p class="about-section__desc">
-            집현전21은 공공의 가치를 중심으로 연구와 실천을 연결하는 지식 공동체이며, 다음의 원칙을 바탕으로 운영됩니다.
-          </p>
-        </div>
-
-        <div class="about-principles">
-          <article class="principle-card">
-            <div class="principle-card__badge">Principle 01</div>
-            <h3 class="principle-card__title">공공성</h3>
-            <p class="principle-card__text">
-              지식과 연구는 사회 전체의 공익을 위해 사용되어야 합니다.
-              집현전21은 특정 이익이 아니라 공공의 가치를 중심에 둡니다.
-            </p>
-          </article>
-
-          <article class="principle-card">
-            <div class="principle-card__badge">Principle 02</div>
-            <h3 class="principle-card__title">신뢰</h3>
-            <p class="principle-card__text">
-              연구와 활동의 과정, 결과, 운영을 투명하게 공유하며
-              책임 있는 조직 운영을 통해 신뢰를 구축합니다.
-            </p>
-          </article>
-
-          <article class="principle-card">
-            <div class="principle-card__badge">Principle 03</div>
-            <h3 class="principle-card__title">실천</h3>
-            <p class="principle-card__text">
-              연구는 지식에 머무르지 않고 사회적 변화와 실행 가능한 대안으로 이어져야 합니다.
-            </p>
-          </article>
-
-          <article class="principle-card">
-            <div class="principle-card__badge">Principle 04</div>
-            <h3 class="principle-card__title">협력</h3>
-            <p class="principle-card__text">
-              기관, 기업, 시민사회, 전문가 네트워크와의 협력을 통해
-              지식과 실천의 연결을 확장합니다.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="about-section about-section--soft">
-      <div class="container">
-        <div class="about-section__head">
-          <h2 class="about-section__title">활동 방식</h2>
-          <p class="about-section__desc">
-            집현전21은 연구, 공론, 확산의 흐름을 통해 지식 공동체의 역할을 수행합니다.
-          </p>
-        </div>
-
-        <div class="about-flow">
-          <article class="flow-card">
-            <div class="flow-card__step">01</div>
-            <h3 class="flow-card__title">연구</h3>
-            <p class="flow-card__text">
-              사회와 공동체의 주요 과제를 근거 기반으로 분석하고 정리합니다.
-            </p>
-          </article>
-
-          <article class="flow-card">
-            <div class="flow-card__step">02</div>
-            <h3 class="flow-card__title">공론</h3>
-            <p class="flow-card__text">
-              포럼, 세미나, 지식교류 활동을 통해 사회적 대화와 공론의 장을 만듭니다.
-            </p>
-          </article>
-
-          <article class="flow-card">
-            <div class="flow-card__step">03</div>
-            <h3 class="flow-card__title">확산</h3>
-            <p class="flow-card__text">
-              발간물, 교육, 프로젝트, 협력을 통해 연구 성과를 사회적 자산으로 확산합니다.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
+<section class="about-hero" style="background:#0b1736;color:white;text-align:center"><div class="container"><p style="color:#e4d3aa;letter-spacing:.12em">JIPHYEONJEON21 THINK TANK</p><h1 class="about-hero__title" style="color:white">집현전21이란?</h1><p style="color:#e4d3aa;font-size:clamp(20px,3vw,30px);font-weight:700">600년의 지혜를 이어, 새로운 시대의 미래를 열다</p><p>지혜를 공공의 가치로 확산하는 열린 지식공동체</p></div></section>
+<section class="about-section "><div class="container"><div class="about-section__head"><p style="color:#9a7839;font-weight:700;letter-spacing:.12em">01 · HERITAGE</p><h2 class="about-section__title">역사적 뿌리와 정신</h2></div><article class="about-card heritage-layout"><div class="heritage-copy"><p>1420년, 조선의 세종대왕은 집현전을 확대·개편하여 학문 연구와 인재 양성, 문화 발전을 위한 국가 학술기관으로 발전시켰습니다.</p><p>집현전은 당대의 뛰어난 학자들이 모여 지식과 지혜를 나누고, 학문적 연구를 통해 백성의 삶과 사회 발전에 기여했던 지식의 중심이었습니다.</p><p>세종대왕의 애민정신과 창조정신은 학문과 과학기술, 문화예술의 발전으로 이어졌으며, 훈민정음의 창제는 지식이 특정 계층의 전유물이 아닌 모든 사람이 함께 누릴 수 있는 가치임을 보여주었습니다.</p><p>이러한 역사적 정신은 600여 년이 지난 오늘날에도 우리에게 깊은 의미를 전해주고 있습니다.</p></div><figure class="heritage-photo"><img src="assets/jiphyeonjeon-history.jpg" alt="경복궁 수정전 정면 전경" width="1600" height="1067" loading="lazy"><figcaption><strong>경복궁 수정전(修政殿)</strong><p>세종 시대 집현전이 자리했던 터에 세워진 건축물입니다.</p><small>Photo: De-Shao Liu / <a href="https://commons.wikimedia.org/wiki/File:Sujeongjeon_2018-09-05.jpg">Wikimedia Commons</a> / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · 크기 조정</small></figcaption></figure></article></div></section>
+<section class="about-section about-section--soft"><div class="container"><div class="about-section__head"><p style="color:#9a7839;font-weight:700;letter-spacing:.12em">02 · LEGACY</p><h2 class="about-section__title">21세기, 집현전 정신의 새로운 계승</h2></div><article class="about-card" style="max-width:960px;margin:auto;line-height:1.95;word-break:keep-all;overflow-wrap:anywhere"><p>집현전21은 세종대왕의 애민정신과 창조정신, 그리고 집현전의 학문적 전통을 현대적으로 계승하고 발전시키고자 하는 민간 지식공동체입니다.</p><p>21세기는 인공지능과 과학기술의 발전, 인구구조의 변화, 환경문제, 교육과 문화의 변화 등 새로운 시대적 과제에 직면하고 있습니다.</p><p>이러한 변화 속에서 한 분야의 전문성만으로는 해결하기 어려운 문제들이 증가하고 있으며, 다양한 학문과 경험을 연결하는 통합적 지혜와 협력이 더욱 중요해지고 있습니다.</p><p>집현전21은 이러한 시대적 요구에 부응하여 다양한 분야의 전문가들이 지식과 경험을 공유하고, 학문적 성과를 사회적 가치로 연결하는 열린 지식 플랫폼을 지향합니다.</p></article></div></section>
+<section class="about-section "><div class="container"><div class="about-section__head"><p style="color:#9a7839;font-weight:700;letter-spacing:.12em">03 · IDENTITY</p><h2 class="about-section__title">집현전21의 정체성</h2></div><article class="about-card" style="max-width:960px;margin:auto;line-height:1.95;word-break:keep-all;overflow-wrap:anywhere"><p>집현전21은 특정 개인이나 집단의 이해관계를 넘어 사람과 사회를 이롭게 하는 공공의 가치를 추구합니다.</p><p>인문학, 교육, 문화예술, 법률, 사회복지, 환경, 과학기술, 인공지능 등 다양한 분야의 전문성을 바탕으로 학문 간 경계를 허물고 새로운 지식과 가능성을 탐구합니다.</p><p>학문적 자율성과 다양성을 존중하며, 특정 정치적·이념적 이해관계에 치우치지 않는 공익적 활동을 지향합니다.</p><p>집현전21은 지식을 축적하는 데 머무르지 않고, 지식을 나누고 지혜를 실천함으로써 사회에 긍정적인 변화를 만들어가는 지식공동체입니다.</p></article></div></section>
+<section class="about-section about-section--soft"><div class="container"><div class="about-section__head"><p style="color:#9a7839;font-weight:700;letter-spacing:.12em">04 · VISION & MISSION</p><h2 class="about-section__title">비전과 미션</h2></div><div class="about-grid"><article class="about-card"><div class="about-card__badge">VISION</div><h3 class="about-card__title">지혜를 공공의 가치로 확산하는 미래지향적 지식공동체</h3></article><article class="about-highlight"><div class="about-highlight__eyebrow">MISSION</div><h3 class="about-highlight__title">다양한 분야의 지식과 전문성을 연결하고, 학문과 실천의 조화를 통해 사람과 사회의 지속가능한 발전에 기여한다.</h3></article></div></div></section>
+<section class="about-section "><div class="container"><div class="about-section__head"><p style="color:#9a7839;font-weight:700;letter-spacing:.12em">05 · CORE VALUES</p><h2 class="about-section__title">6대 핵심 가치</h2></div><div class="intro-card-grid"><article class="principle-card"><div class="principle-card__badge">Humanity</div><h3 class="principle-card__title">애민(愛民)</h3><p class="principle-card__text">인간의 존엄과 행복을 존중하며 사람과 사회를 이롭게 합니다.</p></article><article class="principle-card"><div class="principle-card__badge">Creativity</div><h3 class="principle-card__title">창조(創造)</h3><p class="principle-card__text">새로운 사고와 융합적 연구를 통해 미래의 가능성을 열어갑니다.</p></article><article class="principle-card"><div class="principle-card__badge">Public Value</div><h3 class="principle-card__title">공공(公共)</h3><p class="principle-card__text">개인의 이익을 넘어 공동체와 사회 전체의 가치를 추구합니다.</p></article><article class="principle-card"><div class="principle-card__badge">Integrity</div><h3 class="principle-card__title">신뢰(信賴)</h3><p class="principle-card__text">학문적 정직성과 객관성, 사회적 책임을 중요하게 생각합니다.</p></article><article class="principle-card"><div class="principle-card__badge">Action</div><h3 class="principle-card__title">실천(實踐)</h3><p class="principle-card__text">지식과 연구의 성과가 실질적인 사회적 가치로 이어지도록 노력합니다.</p></article><article class="principle-card"><div class="principle-card__badge">Collaboration</div><h3 class="principle-card__title">협력(協力)</h3><p class="principle-card__text">세대와 계층, 학문과 산업, 국가와 문화의 경계를 넘어 함께 발전합니다.</p></article></div></div></section>
+<section class="about-section about-section--soft"><div class="container"><div class="about-section__head"><p style="color:#9a7839;font-weight:700;letter-spacing:.12em">06 · ACTIVITIES</p><h2 class="about-section__title">주요 활동 방향</h2></div><div class="intro-card-grid"><article class="flow-card"><div class="flow-card__step">01</div><h3 class="flow-card__title">학술연구 및 전문지식 교류</h3></article><article class="flow-card"><div class="flow-card__step">02</div><h3 class="flow-card__title">학술포럼과 세미나 개최</h3></article><article class="flow-card"><div class="flow-card__step">03</div><h3 class="flow-card__title">교육 및 미래 인재 양성</h3></article><article class="flow-card"><div class="flow-card__step">04</div><h3 class="flow-card__title">인문학과 인공지능의 융합 연구</h3></article><article class="flow-card"><div class="flow-card__step">05</div><h3 class="flow-card__title">문화예술 발전 및 국제문화 교류</h3></article><article class="flow-card"><div class="flow-card__step">06</div><h3 class="flow-card__title">사회복지 및 공익적 사회공헌</h3></article><article class="flow-card"><div class="flow-card__step">07</div><h3 class="flow-card__title">지속가능한 사회 발전을 위한 연구</h3></article><article class="flow-card"><div class="flow-card__step">08</div><h3 class="flow-card__title">국내외 전문기관과의 협력 및 네트워크 구축</h3></article><article class="flow-card"><div class="flow-card__step">09</div><h3 class="flow-card__title">연구성과의 공유와 대중화</h3></article></div></div></section>
+<section class="about-section "><div class="container"><div class="about-section__head"><p style="color:#9a7839;font-weight:700;letter-spacing:.12em">07 · FUTURE</p><h2 class="about-section__title">우리가 만들어가는 미래</h2></div><article class="about-card" style="max-width:960px;margin:auto;line-height:1.95;word-break:keep-all;overflow-wrap:anywhere"><p>집현전21은 지식이 소수에게 머무르지 않고 사회 전체로 확산되며, 학문이 연구실에 머무르지 않고 사람들의 삶 속에서 가치 있게 실현되는 미래를 꿈꿉니다.</p><p>전문가의 지식과 시민의 경험이 만나고, 과거의 지혜와 미래의 기술이 연결되며, 세대와 문화의 경계를 넘어 함께 성장하는 열린 지식공동체를 만들어가겠습니다.</p><p>600여 년 전 집현전이 새로운 시대의 학문과 문화 발전에 기여했듯이, 집현전21은 오늘의 지혜를 내일의 가치로 이어가며 더 나은 사회와 인류 공동의 발전에 기여하고자 합니다.</p></article></div></section>
+<section style="background:#0b1736;color:white;text-align:center;padding:48px 20px"><h2 style="color:#e4d3aa">600년의 정신, 21세기의 지혜.</h2><p>지혜를 공공의 가치로, 지식을 실천의 가치로.</p><strong>집현전21</strong></section>
   </main>
 
   <div id="siteFooter"></div>
